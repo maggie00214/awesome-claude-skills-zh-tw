@@ -75,6 +75,7 @@ Skill 是一個可安裝的指令包，讓 Claude Code 學會處理特定類型�
 | **deep-research** | 呼叫 Gemini Deep Research 執行多步驟自主研究 | [sanjay3290/ai-skills](https://github.com/sanjay3290/ai-skills/tree/main/skills/deep-research) |
 | **recursive-research** | 遞迴式深度研究，可達博士級跨領域研究深度 | [Anjos2/recursive-research](https://github.com/Anjos2/recursive-research) |
 | **subagent-driven-development** | 派發獨立子代理並設置程式碼審查檢查點 | [NeoLabHQ/context-engineering-kit](https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/sadd/skills/subagent-driven-development) |
+| **ax-extract-workflow** | 從本機 ax 工作階段、提交紀錄、skill 使用與子代理活動，還原 PR、功能、報告等交付物的產出流程 | [Necmttn/ax](https://github.com/Necmttn/ax/tree/main/skills/ax-extract-workflow) |
 | **google-workspace-skills** | Gmail、日曆、Docs、Sheets、Slides、Drive 整合 | [sanjay3290/ai-skills](https://github.com/sanjay3290/ai-skills/tree/main/skills) |
 | **notebooklm-integration** | 整合 NotebookLM，以來源為基礎回答問題 | [PleasePrompto/notebooklm-skill](https://github.com/PleasePrompto/notebooklm-skill) |
 | **tapestry** | 將相關文件相互連結並整合成知識網路 | [michalparkola/tapestry-skills-for-claude-code](https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/tapestry) |
