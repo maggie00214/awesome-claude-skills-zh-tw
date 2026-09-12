@@ -93,6 +93,7 @@ Skill 是一個可安裝的指令包，讓 Claude Code 學會處理特定類型�
 | **anydesign** | 分析圖片、URL、Figma 檔案，生成結構化設計系統 | [uxKero/anydesign](https://github.com/uxKero/anydesign) |
 | **imagen** | 使用 Google Gemini 圖片生成 API 產出 UI 原型、圖示 | [sanjay3290/ai-skills](https://github.com/sanjay3290/ai-skills/tree/main/skills/imagen) |
 | **youtube-transcript** | 擷取 YouTube 影片字幕並摘要 | [michalparkola/tapestry-skills-for-claude-code](https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/youtube-transcript) |
+| **OrkasVideoStudio** | MIT 授權、本地優先的 TypeScript CLI 與 MCP 工具組，附 Claude Code 技能，透過可編輯的 `plan.json` 時間軸製作與剪輯影片 | [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) |
 
 ---
 
