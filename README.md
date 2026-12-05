@@ -93,6 +93,7 @@ Skill 是一個可安裝的指令包，讓 Claude Code 學會處理特定類型�
 | **anydesign** | 分析圖片、URL、Figma 檔案，生成結構化設計系統 | [uxKero/anydesign](https://github.com/uxKero/anydesign) |
 | **imagen** | 使用 Google Gemini 圖片生成 API 產出 UI 原型、圖示 | [sanjay3290/ai-skills](https://github.com/sanjay3290/ai-skills/tree/main/skills/imagen) |
 | **youtube-transcript** | 擷取 YouTube 影片字幕並摘要 | [michalparkola/tapestry-skills-for-claude-code](https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/youtube-transcript) |
+| **viralforge** | 分析本機短影片結構，透過 CLI / MCP 匯出可編輯 VFML 專案 | [fendouai/ViralForge](https://github.com/fendouai/ViralForge/tree/main/skills/viralforge) |
 
 ---
 
