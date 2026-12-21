@@ -78,6 +78,7 @@ Skill 是一個可安裝的指令包，讓 Claude Code 學會處理特定類型�
 | **google-workspace-skills** | Gmail、日曆、Docs、Sheets、Slides、Drive 整合 | [sanjay3290/ai-skills](https://github.com/sanjay3290/ai-skills/tree/main/skills) |
 | **notebooklm-integration** | 整合 NotebookLM，以來源為基礎回答問題 | [PleasePrompto/notebooklm-skill](https://github.com/PleasePrompto/notebooklm-skill) |
 | **tapestry** | 將相關文件相互連結並整合成知識網路 | [michalparkola/tapestry-skills-for-claude-code](https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/tapestry) |
+| **ai-tutor** | 依據來源資料規劃學習與測驗，透過權限表確認變更並限制代理操作 | [lynote-ai/ai-study-agent](https://github.com/lynote-ai/ai-study-agent/tree/main/skills/ai-tutor) |
 
 ---
 
