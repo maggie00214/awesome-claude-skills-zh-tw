@@ -72,6 +72,7 @@ Skill 是一個可安裝的指令包，讓 Claude Code 學會處理特定類型�
 | Skill | 說明 | 連結 |
 |---|---|---|
 | **n8n-skills** | 讓 AI 理解並操作 n8n 工作流，建立自動化流程 | [haunchen/n8n-skills](https://github.com/haunchen/n8n-skills) |
+| **formpine** | 將活動簡介整理成報名表，確認發布後取得填寫連結、QR Code 與網頁嵌入碼 | [qiayanai/formpine](https://github.com/qiayanai/formpine) |
 | **deep-research** | 呼叫 Gemini Deep Research 執行多步驟自主研究 | [sanjay3290/ai-skills](https://github.com/sanjay3290/ai-skills/tree/main/skills/deep-research) |
 | **recursive-research** | 遞迴式深度研究，可達博士級跨領域研究深度 | [Anjos2/recursive-research](https://github.com/Anjos2/recursive-research) |
 | **subagent-driven-development** | 派發獨立子代理並設置程式碼審查檢查點 | [NeoLabHQ/context-engineering-kit](https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/sadd/skills/subagent-driven-development) |
